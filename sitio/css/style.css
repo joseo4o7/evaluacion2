@@ -1,0 +1,36 @@
+.container {
+    margin: 30px auto;
+}
+
+body {
+  background-color: #c5d9ed;
+  margin: 0;
+  padding: 120px;
+   
+}
+
+input, select {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+h2 {
+    color: #3582c4;
+    font-size: 50px;
+}
+
+p {
+    color: #50575e;
+    font-size: 30px;
+}
+
+.btn-enviar {
+    background-color: #3582c4; 
+    color: white;
+    border: none;
+}
+
+.btn-enviar:hover {
+    background-color: #e96b0c; 
+}
+

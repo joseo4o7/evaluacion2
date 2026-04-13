@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+        <h2>Formulario</h2>
+        <hr>
+        <p>Ejemplo de formulario con validaciones.</p>
+        <form onsubmit="return validar()" action="proceso.html">
+        <div class="row">
+           <div class="col-md-6 my-2">
+           <label for="username" class="form-label">Nombre de usuario</label>
+           <input type="text" class="form-control" id="username" placeholder="Ej: Jose06" oninput="capitalizarUsername()">
+        
+           <div id="username-msg" class="form-text" hidden></div>
+        </div>    
+        <div class="col-md-3 my-2">
+           <label for="password" class="form-label">Clave</label>
+           <input type="password" class="form-control" id="password">
+           <div id="password-msg" class="form-text" hidden></div>
+        </div>
+        <div class="col-md-3 my-2">
+            <label for="re-password" class="form-label">Reingreso de clave</label>
+            <input type="password" class="form-control" id="re-password">
+            <div id="re-password-msg" class="form-text" hidden></div>
+        </div>
+           </div>
+
+        <div class="row">
+            <div class="col-md-8 my-2">
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input type="text" class="form-control" id="email">
+            <div id="email-msg" class="form-text" hidden></div>
+        </div>
+        </div>
+        
+
+        <div class="row">
+
+         <div class="col-md-6 my-2">
+        <label for="direccion" class="form-label">Dirección</label>
+        <input type="text" class="form-control" id="direccion">
+        <div id="direccion-msg" class="form-text" hidden></div>
+     </div>
+      
+    <div class="col-md-6 my-2">
+        <label for="comuna" class="form-label">Comuna</label>
+        <select id="comuna" class="form-control">
+            <option value="">Seleccione una comuna</option>
+            <option value="mariquina">Mariquina</option>
+            <option value="valdivia">Valdivia</option>
+            <option value="panguipulli">Panguipulli</option>
+        </select>
+        <div id="comuna-msg" class="form-text" hidden></div>
+    </div>
+</div>
+
+<div class="row">
+    
+    <div class="col-md-6 my-2">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <input type="text" class="form-control" id="telefono">
+        <div id="telefono-msg" class="form-text" hidden></div>
+    </div>
+
+    
+    <div class="col-md-6 my-2">
+        <label for="web" class="form-label">Página web personal</label>
+        <input type="text" class="form-control" id="web"  placeholder="Ej: https://mihistoria.com">
+        
+        <div id="web-msg" class="form-text" hidden></div>
+    </div>
+</div>
+   
+    <div class="row">
+    <div class="col-md-4 my-2">
+     <input type="text" class="form-control" id="hobby" placeholder="Ingresa una afición">
+    <div id="hobby-msg" class="form-text" hidden></div>
+    </div>
+         <div class="col-md-2 my-2">
+            
+    <button class="btn btn-success w-50" onclick="agregar()" type="button">Agregar</button>
+            </div>
+            </div>   
+        
+
+        <div class="row">
+        <div class="col-md-6 my-2">
+         <ul id="lista-hobbies" class="list-group"></ul>
+            </div>
+            </div>
+
+            
+         <button type="submit" class="btn btn-enviar w-100">Enviar</button>
+        </form>
+    </main>
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
